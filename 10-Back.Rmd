@@ -1,0 +1,14 @@
+# Back to first year.
+
+## The Fundamental Theorem for Line Integrals 
+
+> This chapter based on sturat's book readings *Friday, 6 March, 2026*
+
+
+
+
+<embed src="fig/FTC.pdf" width="600" height="1000" type="application/pdf">
+
+## Green's Theorem 
+
+<embed src="fig/Green.pdf" width="600" height="1000" type="application/pdf">

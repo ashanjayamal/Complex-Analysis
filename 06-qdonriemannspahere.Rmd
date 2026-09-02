@@ -1,9 +1,9 @@
 # Quadric Differentials
 
-
-
 <iframe src="https://quadraticdiffrentialriemannsphere.netlify.app/" width="100%" height="1000"></iframe>   
 
+**Note**. The current implementation still contains several numerical inconsistencies and potential bugs. These appear to arise from limitations in the machine‑precision upper bounds used in the computations. As illustrated in the following figure, the numerical method begins to break down near the extremal values, suggesting that tighter or more stable upper‑bound controls may be required.
+![](fig/pic 107.png)
 This was generated using AI^[The content was produced with assistance from multiple AI systems, including Google Gemini, Anthropic Claude, ChatGPT, and Microsoft Copilot; therefore, credit cannot be attributed to a single model.]
 
 

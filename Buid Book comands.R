@@ -11,3 +11,7 @@ rmarkdown::clean_site(preview = FALSE)
 
 bookdown::render_book("index.Rmd", "bookdown::gitbook")   
 render_book(input = "index.Rmd", output_format = "bookdown::gitbook", clean = TRUE)
+
+
+
+
