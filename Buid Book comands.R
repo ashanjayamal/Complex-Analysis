@@ -5,6 +5,7 @@ serve_book(dir = ".", output_dir = "_book", preview = TRUE,in_session = TRUE, qu
 # Buid Book
 rmarkdown::render_site(encoding = 'UTF-8')
 
+# Remove pervious
 rmarkdown::clean_site()
 rmarkdown::clean_site(preview = FALSE)
 

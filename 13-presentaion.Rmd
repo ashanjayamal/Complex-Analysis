@@ -1,0 +1,11 @@
+# Presentation
+
+<iframe
+    src="fig/presenation/pre.html"
+    width="100%"
+    height="600px"
+    style="border: none;"
+    allowfullscreen>
+    
+<link rel="stylesheet" href="xaringan-themer.css">
+</iframe>
